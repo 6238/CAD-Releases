@@ -9,3 +9,6 @@
 
 [https://cad.onshape.com/documents/b2bedde34c84af550680a6fd/w/e2f205e79f3454ae34cb2ad7/e/3b8efe852afd33297080c793?configuration=default&renderMode=0&uiState=6aeccc69c22d340b7cf5c088]
 -configurable 3d printed elevator bearing blocks 
+
+[https://cad.onshape.com/documents/e57e99cad312c22e9ade8a5b/w/8648ca24edc3204d89c1be7b/e/d61374113526494df8e346af]
+-PenguinCore, system core simulator with a pi5
